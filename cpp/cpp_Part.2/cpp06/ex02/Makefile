@@ -6,15 +6,15 @@
 #    By: smonte-e <smonte-e@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2024/05/17 16:51:25 by smonte-e          #+#    #+#              #
-#    Updated: 2024/05/17 16:51:36 by smonte-e         ###   ########.fr        #
+#    Updated: 2024/05/17 18:48:44 by smonte-e         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME = Identify\ real\ type
-CFLAGS = -Wall -Werror -Wextra -std=c++98
+CFLAGS = -Wall -Werror -Wextra -std=c++98 -g
 RM = rm -f
 GCC = g++
-SRC = main.cpp
+SRC = main.cpp Base.cpp
 
 OBJS = $(SRC:.cpp=.o)
 
