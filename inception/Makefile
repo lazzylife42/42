@@ -6,7 +6,7 @@
 #    By: smonte-e <smonte-e@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2024/05/06 03:08:46 by sab               #+#    #+#              #
-#    Updated: 2024/05/10 19:55:47 by smonte-e         ###   ########.fr        #
+#    Updated: 2024/06/05 23:03:48 by smonte-e         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -42,7 +42,7 @@ help:
 	@echo "  up      : Démarrer les conteneurs"
 	@echo "  down    : Arrêter et supprimer les conteneurs"
 	@echo "  nuke    : Tout supprimer ce qu'a installé Docker"
-	@echo "	 re      : make down, build and up"
+	@echo "  re      : make down, build and up"
 	@echo "  help    : Afficher ce message d'aide"
 
 
